@@ -31,7 +31,8 @@ setup(
         ],
     },
     requires=[
-        'pelican'
+        'pelican',
+        'pytz; sys_platform=="linux"'
     ],
     classifiers=[
         'Development Status :: 5 - Production/Stable',
